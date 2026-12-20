@@ -14,6 +14,8 @@ LINE = 'sorry, paw typed this. also i sat on the phone and ordered 40 tennis bal
 
 def main() -> None:
     # Gate: UTF-8, one line, 1-160 characters, not only whitespace.
+    # The lowercase, paw-typed voice is deliberate: it reads like a
+    # text the dog actually sent, not a caption written about it.
     assert LINE.strip() and 1 <= len(LINE) <= 160 and "\n" not in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
